@@ -245,4 +245,24 @@
 }
 
 
+.video-section {
+    text-align: center;
+    padding: 20px;
+}
+
+.video-thumbnail {
+    width: 100%;
+    max-width: 750px;
+    border-radius: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+
+.video-thumbnail:hover {
+    transform: scale(1.02);
+}
+
+
+
 
